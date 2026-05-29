@@ -31,6 +31,10 @@ class Program
                 case "2":
                     Console.Write("Введите B: ");
                     b = double.Parse(Console.ReadLine());
+                    break;                
+                case "3":
+                    Console.WriteLine($"{a} + {b} = {a + b}");
+                    Console.ReadKey();
                     break;
                 case "0":
                     return;
