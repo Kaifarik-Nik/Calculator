@@ -43,6 +43,13 @@ class Program
                 case "5":
                     Console.WriteLine($"{a} * {b} = {a * b}");
                     Console.ReadKey();
+                    break;                
+                case "6":
+                    if (b != 0)
+                        Console.WriteLine($"{a} / {b} = {a / b}");
+                    else
+                        Console.WriteLine("Ошибка: деление на ноль!");
+                    Console.ReadKey();
                     break;
                 case "0":
                     return;
