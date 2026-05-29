@@ -39,6 +39,10 @@ class Program
                 case "4":
                     Console.WriteLine($"{a} - {b} = {a - b}");
                     Console.ReadKey();
+                    break;                
+                case "5":
+                    Console.WriteLine($"{a} * {b} = {a * b}");
+                    Console.ReadKey();
                     break;
                 case "0":
                     return;
